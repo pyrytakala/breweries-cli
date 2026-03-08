@@ -28,11 +28,11 @@ breweriesResource
     "after",
     `
 Examples:
-  openbrewery-cli breweries list
-  openbrewery-cli breweries list --by-city Portland
-  openbrewery-cli breweries list --by-state Oregon --by-type micro
-  openbrewery-cli breweries list --by-country USA --per-page 100 --json
-  openbrewery-cli breweries list --sort name:asc`
+  breweries-cli breweries list
+  breweries-cli breweries list --by-city Portland
+  breweries-cli breweries list --by-state Oregon --by-type micro
+  breweries-cli breweries list --by-country USA --per-page 100 --json
+  breweries-cli breweries list --sort name:asc`
   )
   .action(async (opts) => {
     try {
@@ -65,8 +65,8 @@ breweriesResource
     "after",
     `
 Examples:
-  openbrewery-cli breweries get madtree-brewing-cincinnati
-  openbrewery-cli breweries get madtree-brewing-cincinnati --json`
+  breweries-cli breweries get madtree-brewing-cincinnati
+  breweries-cli breweries get madtree-brewing-cincinnati --json`
   )
   .action(async (id, opts) => {
     try {
@@ -89,9 +89,9 @@ breweriesResource
     "after",
     `
 Examples:
-  openbrewery-cli breweries search "dog"
-  openbrewery-cli breweries search "samuel adams" --json
-  openbrewery-cli breweries search "stone" --per-page 10`
+  breweries-cli breweries search "dog"
+  breweries-cli breweries search "samuel adams" --json
+  breweries-cli breweries search "stone" --per-page 10`
   )
   .action(async (query, opts) => {
     try {
@@ -116,9 +116,9 @@ breweriesResource
     "after",
     `
 Examples:
-  openbrewery-cli breweries random
-  openbrewery-cli breweries random --size 5
-  openbrewery-cli breweries random --size 3 --json`
+  breweries-cli breweries random
+  breweries-cli breweries random --size 5
+  breweries-cli breweries random --size 3 --json`
   )
   .action(async (opts) => {
     try {
@@ -148,9 +148,9 @@ breweriesResource
     "after",
     `
 Examples:
-  openbrewery-cli breweries meta
-  openbrewery-cli breweries meta --by-country South Korea
-  openbrewery-cli breweries meta --by-type micro --json`
+  breweries-cli breweries meta
+  breweries-cli breweries meta --by-country South Korea
+  breweries-cli breweries meta --by-type micro --json`
   )
   .action(async (opts) => {
     try {

@@ -34,7 +34,7 @@ exampleResource
   .option("--fields <cols>", "Comma-separated columns to display")
   .option("--json", "Output as JSON")
   .option("--format <fmt>", "Output format: text, json, csv, yaml")
-  .addHelpText("after", "\nExamples:\n  openbrewery-cli examples list\n  openbrewery-cli examples list --limit 5 --json")
+  .addHelpText("after", "\nExamples:\n  breweries-cli examples list\n  breweries-cli examples list --limit 5 --json")
   .action(async (opts: ActionOpts) => {
     try {
       const data = await client.get("/examples", {
@@ -57,7 +57,7 @@ exampleResource
   .argument("<id>", "Example ID")
   .option("--json", "Output as JSON")
   .option("--format <fmt>", "Output format: text, json, csv, yaml")
-  .addHelpText("after", "\nExample:\n  openbrewery-cli examples get abc123")
+  .addHelpText("after", "\nExample:\n  breweries-cli examples get abc123")
   .action(async (id: string, opts: ActionOpts) => {
     try {
       const data = await client.get(`/examples/${id}`);
@@ -74,7 +74,7 @@ exampleResource
   .requiredOption("--name <name>", "Name for the example")
   .option("--description <desc>", "Optional description")
   .option("--json", "Output as JSON")
-  .addHelpText("after", '\nExample:\n  openbrewery-cli examples create --name "My Example"')
+  .addHelpText("after", '\nExample:\n  breweries-cli examples create --name "My Example"')
   .action(async (opts: ActionOpts) => {
     try {
       const data = await client.post("/examples", {
@@ -95,7 +95,7 @@ exampleResource
   .option("--name <name>", "New name")
   .option("--description <desc>", "New description")
   .option("--json", "Output as JSON")
-  .addHelpText("after", '\nExample:\n  openbrewery-cli examples update abc123 --name "Updated"')
+  .addHelpText("after", '\nExample:\n  breweries-cli examples update abc123 --name "Updated"')
   .action(async (id: string, opts: ActionOpts) => {
     try {
       const body: Record<string, unknown> = {};
@@ -114,7 +114,7 @@ exampleResource
   .description("Delete an example")
   .argument("<id>", "Example ID")
   .option("--json", "Output as JSON")
-  .addHelpText("after", "\nExample:\n  openbrewery-cli examples delete abc123")
+  .addHelpText("after", "\nExample:\n  breweries-cli examples delete abc123")
   .action(async (id: string, opts: ActionOpts) => {
     try {
       await client.delete(`/examples/${id}`);

@@ -43,7 +43,7 @@ export class CliError extends Error {
 
 /** Suggestion map for common HTTP status codes */
 const SUGGESTIONS: Record<number, string> = {
-  401: "Check your token: openbrewery-cli auth test",
+  401: "Check your token: breweries-cli auth test",
   403: "Insufficient permissions. Check your API token scope.",
   404: "Resource not found. Verify the ID.",
   429: "Rate limited. Wait a moment and try again.",

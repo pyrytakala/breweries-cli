@@ -2,10 +2,10 @@ import { homedir } from "os";
 import { join } from "path";
 
 /** Application name (replaced during api2cli create) */
-export const APP_NAME = "openbrewery";
+export const APP_NAME = "breweries";
 
 /** CLI binary name (replaced during api2cli create) */
-export const APP_CLI = "openbrewery-cli";
+export const APP_CLI = "breweries-cli";
 
 /** API base URL (replaced during api2cli create) */
 export const BASE_URL = "https://api.openbrewerydb.org/v1";

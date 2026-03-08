@@ -1,9 +1,9 @@
 ---
-name: openbrewery-cli
+name: breweries-cli
 description: "Search and explore breweries from the Open Brewery DB - breweries (list, get, search, random, meta). Use when user mentions 'openbrewery', 'brewery', 'breweries', or wants to look up beer/brewing information."
 ---
 
-# openbrewery-cli
+# breweries-cli
 
 CLI for the [Open Brewery DB](https://www.openbrewerydb.org/) — a free, public API with data on breweries worldwide. No authentication required.
 
@@ -14,11 +14,11 @@ Run once per session to make the CLI available:
 export PATH="$HOME/.local/bin:$PATH"
 ```
 
-If `openbrewery-cli` is not found, install and build it:
+If `breweries-cli` is not found, install and build it:
 ```bash
 bun --version || curl -fsSL https://bun.sh/install | bash
-npx api2cli bundle openbrewery
-npx api2cli link openbrewery
+npx api2cli bundle breweries
+npx api2cli link breweries
 export PATH="$HOME/.local/bin:$PATH"
 ```
 
@@ -29,11 +29,11 @@ Always use `--json` flag when calling commands programmatically.
 ### breweries
 
 ```
-openbrewery-cli breweries list [filters]       # List breweries (filterable)
-openbrewery-cli breweries get <id>             # Get a brewery by OBDB ID
-openbrewery-cli breweries search <query>       # Search by name
-openbrewery-cli breweries random [--size n]    # Get random brewery/breweries
-openbrewery-cli breweries meta [filters]       # Get total count + metadata
+breweries-cli breweries list [filters]       # List breweries (filterable)
+breweries-cli breweries get <id>             # Get a brewery by OBDB ID
+breweries-cli breweries search <query>       # Search by name
+breweries-cli breweries random [--size n]    # Get random brewery/breweries
+breweries-cli breweries meta [filters]       # Get total count + metadata
 ```
 
 **List filters:** `--by-city`, `--by-country`, `--by-name`, `--by-state`, `--by-postal`, `--by-type`, `--by-ids`, `--by-dist <lat,lon>`, `--per-page`, `--page`, `--sort`
@@ -42,12 +42,12 @@ openbrewery-cli breweries meta [filters]       # Get total count + metadata
 
 **Examples:**
 ```bash
-openbrewery-cli breweries list --by-city Portland --json
-openbrewery-cli breweries list --by-state Oregon --by-type micro
-openbrewery-cli breweries search "stone brewing" --json
-openbrewery-cli breweries get madtree-brewing-cincinnati --json
-openbrewery-cli breweries random --size 5 --json
-openbrewery-cli breweries meta --by-type micro --json
+breweries-cli breweries list --by-city Portland --json
+breweries-cli breweries list --by-state Oregon --by-type micro
+breweries-cli breweries search "stone brewing" --json
+breweries-cli breweries get madtree-brewing-cincinnati --json
+breweries-cli breweries random --size 5 --json
+breweries-cli breweries meta --by-type micro --json
 ```
 
 ## Global Flags

@@ -7,8 +7,8 @@ import { breweriesResource } from "./resources/breweries.js";
 const program = new Command();
 
 program
-  .name("openbrewery-cli")
-  .description("CLI for the openbrewery API")
+  .name("breweries-cli")
+  .description("CLI for the Open Brewery DB API")
   .version("0.1.0")
   .option("--json", "Output as JSON", false)
   .option("--format <fmt>", "Output format: text, json, csv, yaml", "text")

@@ -10,7 +10,7 @@ authCommand
   .command("set")
   .description("Save your API token")
   .argument("<token>", "Your API token")
-  .addHelpText("after", "\nExample:\n  openbrewery-cli auth set sk-abc123xyz")
+  .addHelpText("after", "\nExample:\n  breweries-cli auth set sk-abc123xyz")
   .action((token: string) => {
     setToken(token);
     log.success("Token saved securely");
@@ -20,10 +20,10 @@ authCommand
   .command("show")
   .description("Display current token (masked by default)")
   .option("--raw", "Show the full unmasked token")
-  .addHelpText("after", "\nExample:\n  openbrewery-cli auth show\n  openbrewery-cli auth show --raw")
+  .addHelpText("after", "\nExample:\n  breweries-cli auth show\n  breweries-cli auth show --raw")
   .action((opts: { raw?: boolean }) => {
     if (!hasToken()) {
-      log.warn("No token configured. Run: openbrewery-cli auth set <token>");
+      log.warn("No token configured. Run: breweries-cli auth set <token>");
       return;
     }
     const token = getToken();
@@ -33,7 +33,7 @@ authCommand
 authCommand
   .command("remove")
   .description("Delete the saved token")
-  .addHelpText("after", "\nExample:\n  openbrewery-cli auth remove")
+  .addHelpText("after", "\nExample:\n  breweries-cli auth remove")
   .action(() => {
     removeToken();
     log.success("Token removed");
@@ -42,7 +42,7 @@ authCommand
 authCommand
   .command("test")
   .description("Verify your token works by making a test API call")
-  .addHelpText("after", "\nExample:\n  openbrewery-cli auth test")
+  .addHelpText("after", "\nExample:\n  breweries-cli auth test")
   .action(async () => {
     try {
       await client.get("/");

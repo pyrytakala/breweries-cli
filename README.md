@@ -18,33 +18,33 @@ npx breweries-cli --help
 ## Usage
 
 ```
-openbrewery-cli breweries list        List breweries with filters
-openbrewery-cli breweries get <id>    Get a brewery by OBDB ID
-openbrewery-cli breweries search <q>  Search breweries by name
-openbrewery-cli breweries random      Get one or more random breweries
-openbrewery-cli breweries meta        Get total counts and metadata
+breweries-cli breweries list        List breweries with filters
+breweries-cli breweries get <id>    Get a brewery by OBDB ID
+breweries-cli breweries search <q>  Search breweries by name
+breweries-cli breweries random      Get one or more random breweries
+breweries-cli breweries meta        Get total counts and metadata
 ```
 
 ## Examples
 
 ```bash
 # List micro breweries in Oregon
-openbrewery-cli breweries list --by-state Oregon --by-type micro
+breweries-cli breweries list --by-state Oregon --by-type micro
 
 # Search by name
-openbrewery-cli breweries search "stone brewing" --json
+breweries-cli breweries search "stone brewing" --json
 
 # Get a specific brewery
-openbrewery-cli breweries get madtree-brewing-cincinnati
+breweries-cli breweries get madtree-brewing-cincinnati
 
 # Get 3 random breweries as JSON
-openbrewery-cli breweries random --size 3 --json
+breweries-cli breweries random --size 3 --json
 
 # Count all breweries in California
-openbrewery-cli breweries meta --by-state California --json
+breweries-cli breweries meta --by-state California --json
 
 # Sort by name, paginate
-openbrewery-cli breweries list --by-city Portland --sort name:asc --per-page 10
+breweries-cli breweries list --by-city Portland --sort name:asc --per-page 10
 ```
 
 ## Filters
