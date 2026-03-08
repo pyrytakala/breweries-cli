@@ -1,6 +1,6 @@
 {
   "name": "breweries-cli",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "CLI for the Open Brewery DB — search and explore breweries worldwide. No API key required.",
   "type": "module",
   "bin": {

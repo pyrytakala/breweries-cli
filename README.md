@@ -1,6 +1,8 @@
 # breweries-cli
 
-CLI for the [Open Brewery DB](https://www.openbrewerydb.org/) — a free, public API with data on breweries worldwide. No API key required.
+Unofficial CLI for the [Open Brewery DB](https://www.openbrewerydb.org/) — a free, public API with data on breweries worldwide. No API key required.
+
+> **Note:** This is a community-maintained project and is not officially affiliated with or endorsed by Open Brewery DB.
 
 ## Install
 
