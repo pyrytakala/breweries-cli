@@ -1,0 +1,37 @@
+{
+  "name": "breweries-cli",
+  "version": "0.1.2",
+  "description": "CLI for the Open Brewery DB — search and explore breweries worldwide. No API key required.",
+  "type": "module",
+  "bin": {
+    "breweries-cli": "./dist/index.js"
+  },
+  "files": [
+    "dist/index.js",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "bun build src/index.ts --outfile dist/index.js --target bun",
+    "dev": "bun run src/index.ts"
+  },
+  "dependencies": {
+    "commander": "^13.0.0",
+    "picocolors": "^1.1.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "bun": ">=1.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "brewery",
+    "beer",
+    "openbrewerydb",
+    "cli",
+    "api",
+    "rest"
+  ]
+}
